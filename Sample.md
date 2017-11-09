@@ -4,3 +4,6 @@
 
 ## Custom Widget
 * [自动完成的QLineEdit(非使用QCompleter版)](http://www.cppblog.com/biao/archive/2009/10/31/99873.html)
+
+## Pro
+* [编译前执行脚本](https://github.com/youthdou/QT-Sample/tree/master/Script-Test)
