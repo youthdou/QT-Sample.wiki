@@ -1,4 +1,4 @@
-## CSS
+## QSS
 * [QPushButton跑进度条](http://www.cnblogs.com/findumars/p/5574442.html)
 
 ## Custom Widget
